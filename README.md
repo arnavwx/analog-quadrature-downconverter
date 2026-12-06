@@ -140,11 +140,3 @@ Simulation waveforms and spectra are stored under [ltspice/plots/](ltspice/plots
     ├── mixer/
     └── oscillator/
 ```
-
-## Contributors
-
-Developed for *Analog Electronic Circuits (EC2.103)*, Spring 2026, IIIT Hyderabad:
-
-- **Parth Tehlan** (`2025102041`)
-- **Arnav Jain** (`2025102030`)
-- **Navya Upadhyay** (`2025112019`)
