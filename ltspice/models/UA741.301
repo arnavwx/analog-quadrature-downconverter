@@ -34,5 +34,6 @@ VLIM  7  8 DC 0
 VLP  91  0 DC 25
 VLN   0 92 DC 25
 .MODEL DX D(IS=800.0E-18)
-.MODEL QX NPN(IS=800.0E-18 BF=62.50)
+* Fixed PNP model to match PNP input stage topology (IEE 3->10, RC1/RC2 4->11/12); original repo file had NPN
+.MODEL QX PNP(IS=800.0E-18 BF=62.50)
 .ENDS
